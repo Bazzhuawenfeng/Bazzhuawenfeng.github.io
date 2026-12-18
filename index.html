@@ -6,7 +6,7 @@
     <title>Huawen Feng | CUA Agents, Post-Training and Evaluation</title>
     <meta
       name="description"
-      content="Huawen Feng is a Senior Researcher at Tencent Hunyuan studying how computer-use agents learn from real workflows and generalize to new tasks."
+      content="Huawen Feng is a Senior Researcher at Tencent Hunyuan working on data governance, training experiments, and comparative evaluation for computer-use agents."
     >
     <link rel="canonical" href="https://bazzhuawenfeng.github.io/">
     <link rel="icon" href="https://github.com/Bazzhuawenfeng.png">
@@ -33,9 +33,9 @@
             desktop, web, and mobile apps.
           </p>
           <p class="bio">
-            Which steps in a demonstration help an agent solve a new task?
-            When an agent performs better, how much of the gain comes from
-            the model, and how much comes from its tools?
+            My research focuses on how trajectory quality and training recipes
+            shape agent behavior, and how to distinguish improvements in the
+            model from those due to its tools and execution environment.
           </p>
           <p class="bio">
             I earned my Ph.D. at the School of Computer Science and Engineering,
@@ -76,36 +76,36 @@
 
       <section class="section" id="research" aria-labelledby="research-title">
         <div class="section-kicker">Research Focus</div>
-        <h2 id="research-title">Training and evaluating computer-use agents</h2>
+        <h2 id="research-title">Data, training, and evaluation for computer-use agents</h2>
         <div class="focus-grid">
           <article class="focus-item">
             <span class="focus-index">01</span>
-            <h3>Trajectory quality</h3>
+            <h3>Data governance</h3>
             <p>
-              I collect human demonstrations and rollouts from multiple teacher
-              models on real workplace tasks. I combine automated checks with
-              human review, remove near-duplicate tasks, and check for overlap
-              with evaluation sets.
+              Automated quality checks and human review flag recurring errors in
+              agent trajectories, such as invalid tool calls and repeated actions
+              that make no progress. Near-duplicate detection helps prevent
+              overlap between training and evaluation tasks.
             </p>
           </article>
           <article class="focus-item">
             <span class="focus-index">02</span>
-            <h3>Long-context SFT</h3>
+            <h3>Training experiments</h3>
             <p>
-              I turn long sequences of workplace actions into training examples
-              for supervised fine-tuning (SFT). I vary the mix of tasks and teacher
-              models and use step-level loss masks to keep redundant actions in
-              context without teaching the model to repeat them.
+              Controlled experiments compare supervised fine-tuning (SFT) recipes
+              on trajectories from real workplace tasks. Ablations test how the
+              mix of tasks and teacher models affects performance and whether
+              step-level loss masking reduces redundant actions.
             </p>
           </article>
           <article class="focus-item">
             <span class="focus-index">03</span>
-            <h3>Agent evaluation</h3>
+            <h3>Evaluation and analysis</h3>
             <p>
-              I compare SFT and reinforcement learning (RL) checkpoints, then
-              vary the agent harness or tools to isolate their effects. I review
-              failed runs to distinguish model errors from problems with the
-              task, environment, or grader.
+              One set of experiments compares state-of-the-art models in a
+              shared harness. Another tests the same model across different
+              harnesses. Failure analysis tracks which errors persist across
+              SFT and reinforcement learning (RL) checkpoints.
             </p>
           </article>
         </div>
@@ -124,11 +124,10 @@
               <span>Tencent Hunyuan, Senior Researcher</span>
             </h3>
             <p>
-              I train CUA agents and build tools that let our team trace training
-              examples back to their source tasks, teacher models, and review
-              history. I run data ablations, compare individual and merged
-              checkpoints, and use recurring failures to decide which workflows
-              to collect next.
+              Data governance for CUA agents, including trajectory quality checks
+              and detection of recurring failure patterns. Ablation studies of
+              SFT recipes and comparative evaluation of state-of-the-art models
+              across agent harnesses.
             </p>
           </article>
           <article class="timeline-item">

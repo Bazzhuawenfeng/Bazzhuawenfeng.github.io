@@ -225,7 +225,7 @@ a:hover {
 }
 
 .byline, .link-row, .section-heading, .publication-controls,
-.link-row a, .location, .footer a, .publication-controls a, .toggle {
+.link-row a, .location, .footer a:not(.top), .publication-controls a, .toggle {
   display: flex;
   align-items: center;
 }

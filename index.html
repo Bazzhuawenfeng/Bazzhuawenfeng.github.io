@@ -9,77 +9,65 @@
       content="Huawen Feng is a Senior Researcher at Tencent Hunyuan working on data governance, training experiments, and comparative evaluation for computer-use agents."
     >
     <link rel="canonical" href="https://bazzhuawenfeng.github.io/">
-    <link rel="icon" href="https://github.com/Bazzhuawenfeng.png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/portrait.jpg">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <script src="site.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#">Huawen Feng</a>
+      <a class="brand" href="#about">Huawen Feng</a>
       <nav class="nav" aria-label="Primary navigation">
+        <a href="#about" aria-current="location">About</a>
         <a href="#research">Research</a>
         <a href="#experience">Experience</a>
         <a href="#publications">Publications</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+        <svg class="icon icon-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+        <svg class="icon icon-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
     </header>
 
     <main>
-      <section class="hero" aria-labelledby="intro-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Senior Researcher at Tencent Hunyuan</p>
+      <section class="hero" id="about" aria-labelledby="intro-title">
+        <div class="identity">
           <h1 id="intro-title">Huawen Feng</h1>
-          <p class="lead">
-            I build general-purpose CUA agents for multi-step tasks across
-            desktop, web, and mobile apps.
-          </p>
-          <p class="bio">
-            My research focuses on how trajectory quality and training recipes
+          <div class="byline">
+            <p>Senior Researcher at <strong>Tencent Hunyuan</strong></p>
+            <span class="location"><svg class="icon icon-mappin" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> Shenzhen, Guangdong</span>
+          </div>
+        </div>
+        <img class="profile-photo" src="assets/portrait.jpg" alt="Huawen Feng" width="460" height="460">
+        <div class="hero-copy">
+          <p>
+            I build general-purpose <strong>CUA agents</strong> for multi-step tasks across
+            desktop, web, and mobile apps. My research focuses on how trajectory quality and training recipes
             shape agent behavior, and how to distinguish improvements in the
             model from those due to its tools and execution environment.
           </p>
-          <p class="bio">
+          <p>
             I earned my Ph.D. at the School of Computer Science and Engineering,
-            South China University of Technology, where I was advised by
-            Prof. Qianli Ma.
+            <strong>South China University of Technology</strong>, where I was advised by
+            <strong>Prof. Qianli Ma</strong>.
           </p>
-          <div class="link-row" aria-label="Profile links">
-            <a href="https://scholar.google.com/citations?user=WsTNqM8AAAAJ&hl=en">Google Scholar</a>
-            <a href="https://orcid.org/0000-0002-9704-1479">ORCID</a>
-            <a href="https://github.com/Bazzhuawenfeng">GitHub</a>
-            <a href="mailto:541119578@qq.com">Email</a>
-          </div>
         </div>
-
-        <aside class="profile-panel" aria-label="Profile summary">
-          <img
-            class="profile-photo"
-            src="https://github.com/Bazzhuawenfeng.png"
-            alt="Huawen Feng"
-            referrerpolicy="no-referrer"
-          >
-          <div class="profile-lines">
-            <div>
-              <span>Current base</span>
-              <strong>Shenzhen, Guangdong</strong>
-            </div>
-            <div>
-              <span>Current role</span>
-              <strong>Senior Researcher</strong>
-            </div>
-            <div>
-              <span>Core themes</span>
-              <strong>Agents, Alignment, RL</strong>
-            </div>
-          </div>
-        </aside>
+        <div class="link-row">
+          <a href="https://scholar.google.com/citations?user=WsTNqM8AAAAJ&amp;hl=en"><img src="assets/icons/googlescholar.svg" alt="">Google Scholar</a>
+          <a href="https://orcid.org/0000-0002-9704-1479"><img src="assets/icons/orcid.svg" alt="">ORCID</a>
+          <a href="https://github.com/Bazzhuawenfeng"><img src="assets/icons/github.svg" alt="">GitHub</a>
+          <a href="mailto:541119578@qq.com"><svg class="icon icon-mail" aria-hidden="true" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Email</a>
+        </div>
       </section>
 
       <section class="section" id="research" aria-labelledby="research-title">
-        <div class="section-kicker">Research Focus</div>
-        <h2 id="research-title">Data, training, and evaluation for computer-use agents</h2>
+        <div class="section-heading">
+          <h2 id="research-title">Research Focus</h2>
+          <p class="themes">Agents <span>/</span> Alignment <span>/</span> RL</p>
+        </div>
         <div class="focus-grid">
           <article class="focus-item">
-            <span class="focus-index">01</span>
+            <span class="illustration" aria-hidden="true"></span>
             <h3>Data governance</h3>
             <p>
               Automated quality checks and human review flag recurring errors in
@@ -89,7 +77,7 @@
             </p>
           </article>
           <article class="focus-item">
-            <span class="focus-index">02</span>
+            <span class="illustration" aria-hidden="true"></span>
             <h3>Training experiments</h3>
             <p>
               Controlled experiments compare supervised fine-tuning (SFT) recipes
@@ -99,7 +87,7 @@
             </p>
           </article>
           <article class="focus-item">
-            <span class="focus-index">03</span>
+            <span class="illustration" aria-hidden="true"></span>
             <h3>Evaluation and analysis</h3>
             <p>
               One set of experiments compares state-of-the-art models in a
@@ -111,17 +99,14 @@
         </div>
       </section>
 
-      <section class="section split-section" id="experience" aria-labelledby="experience-title">
-        <div>
-          <div class="section-kicker">Experience</div>
-          <h2 id="experience-title">Industry research</h2>
-        </div>
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
         <div class="timeline">
           <article class="timeline-item highlight">
             <div class="time">Jan 2026 - Present</div>
             <h3 class="org-title">
               <img class="org-icon" src="assets/icons/hunyuan.png" alt="" aria-hidden="true">
-              <span>Tencent Hunyuan, Senior Researcher</span>
+              <span>Tencent Hunyuan <span class="role">Senior Researcher</span></span>
             </h3>
             <p>
               Data governance for CUA agents, including trajectory quality checks
@@ -134,7 +119,7 @@
             <div class="time">Apr 2025 - Dec 2025</div>
             <h3 class="org-title">
               <img class="org-icon" src="assets/icons/hunyuan.png" alt="" aria-hidden="true">
-              <span>Tencent Hunyuan X, Qingyun Intern</span>
+              <span>Tencent Hunyuan X <span class="role">Qingyun Intern</span></span>
             </h3>
             <p>
               Reinforcement learning and post-training for large reasoning models,
@@ -145,7 +130,7 @@
             <div class="time">Jul 2024 - Apr 2025</div>
             <h3 class="org-title">
               <img class="org-icon" src="assets/icons/microsoft.svg" alt="" aria-hidden="true">
-              <span>Microsoft AI, Research Intern</span>
+              <span>Microsoft AI <span class="role">Research Intern</span></span>
             </h3>
             <p>
               Early-stage training and evaluation for WizardLM-2, followed by leading
@@ -157,7 +142,7 @@
             <div class="time">Jul 2023 - Jul 2024</div>
             <h3 class="org-title">
               <img class="org-icon" src="assets/icons/qwen.png" alt="" aria-hidden="true">
-              <span>Alibaba Tongyi Lab, Research Intern</span>
+              <span>Alibaba Tongyi Lab <span class="role">Research Intern</span></span>
             </h3>
             <p>
               Factuality, preference optimization, and correction methods for LLMs,
@@ -169,7 +154,7 @@
             <div class="time">Apr 2023 - Jul 2023</div>
             <h3 class="org-title">
               <img class="org-icon wide" src="assets/icons/tencent.png" alt="" aria-hidden="true">
-              <span>Tencent AI Platform Department, Algorithm Intern</span>
+              <span>Tencent AI Platform Department <span class="role">Algorithm Intern</span></span>
             </h3>
             <p>
               Worked on an intelligent COVID-19 epidemiological investigation data
@@ -183,14 +168,17 @@
 
       <section class="section" id="publications" aria-labelledby="publications-title">
         <div class="section-heading">
-          <div>
-            <div class="section-kicker">Selected Publications</div>
-            <h2 id="publications-title">Recent work across agents, post-training, and NLP</h2>
+          <h2 id="publications-title">Selected Publications</h2>
+          <div class="publication-controls">
+            <label class="toggle" hidden>
+              <input type="checkbox" id="abstracts" aria-controls="papers" checked>
+              Abstracts
+            </label>
+            <a href="https://scholar.google.com/citations?user=WsTNqM8AAAAJ&amp;hl=en">Full list on Scholar <svg class="icon icon-arrowupright" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
           </div>
-          <a class="text-link" href="https://scholar.google.com/citations?user=WsTNqM8AAAAJ&hl=en">Full list on Scholar</a>
         </div>
 
-        <div class="publication-list">
+        <div class="publication-list" id="papers">
           <article class="publication">
             <div class="pub-meta">
               <span class="venue">ICLR 2026</span>
@@ -376,9 +364,10 @@
     <footer class="footer" id="contact">
       <div>
         <h2>Contact</h2>
-        <p>Email: <a href="mailto:541119578@qq.com">541119578@qq.com</a></p>
+        <a href="mailto:541119578@qq.com"><svg class="icon icon-mail" aria-hidden="true" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>541119578@qq.com</a>
       </div>
       <p class="updated">Last updated <time datetime="2026-12">December 2026</time></p>
+      <a class="top" href="#about" aria-label="Back to top" title="Back to top"><svg class="icon icon-arrowup" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
     </footer>
   </body>
 </html>

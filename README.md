@@ -2,12 +2,25 @@
 
 This repository hosts my academic homepage: <https://bazzhuawenfeng.github.io/>.
 
-I am a senior researcher at Tencent Hunyuan, based in Shenzhen, Guangdong. I
-received my Ph.D. from the School of Computer Science and Engineering, South
-China University of Technology, advised by Prof. Qianli Ma. I work on CUA agents,
-especially human and automated trajectory data construction pipelines,
-data-mixture and loss-mask aware supervised fine-tuning, and Nexus-based
-game-play reinforcement learning sandboxes.
+I am a Senior Researcher at Tencent Hunyuan in Shenzhen, Guangdong. I build
+general-purpose CUA agents for tasks across desktop, web, and mobile apps.
+I earned my Ph.D. at the School of Computer Science and Engineering, South
+China University of Technology, where I was advised by Prof. Qianli Ma.
+
+## Research
+
+- **Trajectory quality.** I collect human demonstrations and model rollouts on
+  real workplace tasks, combine automated checks with human review, and screen
+  for near-duplicates and overlap with evaluation sets.
+- **Long-context SFT.** I study how the mix of tasks and teacher models affects
+  supervised fine-tuning. Step-level loss masks let agents see redundant steps
+  in context without learning to repeat them.
+- **Agent evaluation.** I compare SFT and RL checkpoints, isolate the effects
+  of tools and harnesses, and trace failures back to the model, task,
+  environment, or grader. I use these findings to guide data collection.
+
+[Benchmarks I use](https://bazzhuawenfeng.github.io/#research) include OSWorld,
+WeaveBench, SaaS-Bench, WebArena, AndroidWorld, and MobileWorld.
 
 ## Links
 

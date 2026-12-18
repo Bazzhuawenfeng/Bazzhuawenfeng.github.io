@@ -16,6 +16,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 76px;
 }
 
 body {
@@ -43,7 +44,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  padding: 18px 6vw;
+  padding: 18px max(20px, (100% - 1120px) / 2);
   background: rgba(244, 246, 242, 0.9);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(16px);
@@ -83,11 +84,10 @@ a {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.55fr);
-  gap: 56px;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 72px;
   align-items: center;
-  min-height: 720px;
-  padding: 86px 0 64px;
+  padding: 64px 0;
 }
 
 .eyebrow,
@@ -115,10 +115,19 @@ h1 {
 }
 
 .lead {
-  max-width: 760px;
-  margin-top: 28px;
+  max-width: 690px;
+  margin-top: 20px;
+  font-size: 1.6rem;
+  line-height: 1.35;
+  font-weight: 600;
+  text-wrap: pretty;
+}
+
+.bio {
+  max-width: 670px;
+  margin-top: 16px;
   color: #31423c;
-  font-size: 1.12rem;
+  font-size: 1.06rem;
 }
 
 .link-row {
@@ -147,38 +156,29 @@ h1 {
 }
 
 .profile-panel {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 18px;
-  box-shadow: 0 20px 70px rgba(23, 33, 27, 0.12);
+  min-width: 0;
 }
 
 .profile-photo {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
   object-fit: cover;
-  border-radius: 6px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
   background: #e7ebe7;
 }
 
 .profile-lines {
-  display: grid;
-  gap: 1px;
-  margin-top: 18px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--line);
+  margin-top: 12px;
 }
 
 .profile-lines div {
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
+  display: flex;
+  justify-content: space-between;
   gap: 12px;
-  padding: 14px;
-  background: #fbfcfa;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
 }
 
 .profile-lines span {
@@ -188,10 +188,11 @@ h1 {
 
 .profile-lines strong {
   font-size: 0.95rem;
+  text-align: right;
 }
 
 .section {
-  padding: 86px 0;
+  padding: 64px 0;
   border-top: 1px solid var(--line);
 }
 
@@ -200,12 +201,21 @@ h1 {
   margin-top: 10px;
   font-size: 2.45rem;
   line-height: 1.15;
+  text-wrap: balance;
 }
 
-.focus-grid {
+#research-title {
+  max-width: none;
+}
+
+.focus-grid,
+.benchmarks dl {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
+}
+
+.focus-grid {
   margin-top: 34px;
 }
 
@@ -217,13 +227,12 @@ h1 {
 }
 
 .focus-item {
-  min-height: 280px;
   padding: 24px;
 }
 
 .focus-index {
   display: inline-block;
-  margin-bottom: 44px;
+  margin-bottom: 16px;
   color: var(--tomato);
   font-weight: 900;
 }
@@ -233,9 +242,52 @@ h1 {
   line-height: 1.25;
 }
 
-.focus-item p {
-  margin-top: 14px;
+.focus-item p,
+.benchmarks p {
+  margin-top: 12px;
+  color: #43554e;
+}
+
+.benchmarks {
+  margin-top: 32px;
+}
+
+.benchmarks p {
+  max-width: 860px;
+  margin-top: 6px;
+}
+
+.benchmarks dl {
+  margin: 18px 0 0;
+}
+
+.benchmarks dl > div {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.benchmarks dt {
+  font-size: 0.9rem;
+  font-weight: 700;
   color: var(--muted);
+}
+
+.benchmarks dd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 4px 0 0;
+}
+
+.benchmarks a {
+  color: var(--teal);
+  font-weight: 600;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--line);
+}
+
+.benchmarks a:hover {
+  text-decoration-color: currentColor;
 }
 
 .split-section {
@@ -408,28 +460,40 @@ h1 {
 }
 
 @media (max-width: 900px) {
-  .site-header {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
   .hero {
-    grid-template-columns: 1fr;
-    min-height: auto;
-    padding-top: 58px;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 34px;
+    padding: 44px 0;
   }
 
   h1 {
     font-size: 3rem;
   }
 
-  .profile-panel {
-    max-width: 420px;
+  .lead {
+    font-size: 1.35rem;
+  }
+
+  .profile-lines div {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .profile-lines strong {
+    text-align: left;
   }
 
   .focus-grid,
+  .benchmarks dl,
   .split-section {
     grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .focus-index {
+    float: left;
+    margin: 0 12px 0 0;
+    line-height: 1.45;
   }
 
   .section-heading,
@@ -439,7 +503,25 @@ h1 {
   }
 }
 
-@media (max-width: 560px) {
+@media (max-width: 700px) {
+  html {
+    scroll-padding-top: 108px;
+  }
+
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 14px;
+    gap: 6px;
+  }
+
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 4px;
+    font-size: 0.86rem;
+  }
+
   .hero,
   .section,
   .footer {
@@ -450,20 +532,81 @@ h1 {
     font-size: 2.28rem;
   }
 
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding: 32px 0;
+  }
+
+  .profile-panel {
+    display: grid;
+    grid-template-columns: minmax(94px, 32%) 1fr;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .profile-lines {
+    margin: 0;
+  }
+
+  .profile-lines div {
+    padding: 4px 0;
+    flex-flow: row wrap;
+    gap: 0 8px;
+  }
+
+  .profile-lines span,
+  .profile-lines strong {
+    font-size: 0.85rem;
+  }
+
   .section {
-    padding: 62px 0;
+    padding: 40px 0;
   }
 
   .section h2 {
     font-size: 1.9rem;
   }
 
-  .profile-lines div {
-    grid-template-columns: 1fr;
-    gap: 2px;
-  }
-
+  .focus-item,
   .publication {
     padding: 18px;
+  }
+}
+
+@media (max-width: 740px) {
+  .link-row {
+    margin-top: 22px;
+    gap: 8px;
+  }
+
+  .link-row a {
+    font-size: 0.88rem;
+    padding: 6px 9px;
+  }
+}
+
+@media (max-width: 460px) {
+  .profile-lines div {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 370px) {
+  .eyebrow {
+    font-size: 0.72rem;
+  }
+
+  .nav {
+    font-size: 0.78rem;
+  }
+
+  .link-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .link-row a {
+    justify-content: center;
   }
 }

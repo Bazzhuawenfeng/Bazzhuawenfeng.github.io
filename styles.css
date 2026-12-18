@@ -208,14 +208,10 @@ h1 {
   max-width: none;
 }
 
-.focus-grid,
-.benchmarks dl {
+.focus-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
-}
-
-.focus-grid {
   margin-top: 34px;
 }
 
@@ -242,52 +238,9 @@ h1 {
   line-height: 1.25;
 }
 
-.focus-item p,
-.benchmarks p {
+.focus-item p {
   margin-top: 12px;
   color: #43554e;
-}
-
-.benchmarks {
-  margin-top: 32px;
-}
-
-.benchmarks p {
-  max-width: 860px;
-  margin-top: 6px;
-}
-
-.benchmarks dl {
-  margin: 18px 0 0;
-}
-
-.benchmarks dl > div {
-  padding-top: 12px;
-  border-top: 1px solid var(--line);
-}
-
-.benchmarks dt {
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--muted);
-}
-
-.benchmarks dd {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 16px;
-  margin: 4px 0 0;
-}
-
-.benchmarks a {
-  color: var(--teal);
-  font-weight: 600;
-  text-underline-offset: 4px;
-  text-decoration-color: var(--line);
-}
-
-.benchmarks a:hover {
-  text-decoration-color: currentColor;
 }
 
 .split-section {
@@ -484,7 +437,6 @@ h1 {
   }
 
   .focus-grid,
-  .benchmarks dl,
   .split-section {
     grid-template-columns: 1fr;
     gap: 14px;

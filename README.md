@@ -19,9 +19,6 @@ China University of Technology, where I was advised by Prof. Qianli Ma.
   of tools and harnesses, and trace failures back to the model, task,
   environment, or grader. I use these findings to guide data collection.
 
-[Benchmarks I use](https://bazzhuawenfeng.github.io/#research) include OSWorld,
-WeaveBench, SaaS-Bench, WebArena, AndroidWorld, and MobileWorld.
-
 ## Links
 
 - Google Scholar: <https://scholar.google.com/citations?user=WsTNqM8AAAAJ&hl=en>
